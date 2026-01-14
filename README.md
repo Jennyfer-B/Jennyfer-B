@@ -1,4 +1,4 @@
-# 👋 Salut, moi c’est Jen
+# 👋 Salut, moi c’est Jennyfer
 
 💻 Développeuse web en reconversion  
 📱 Intéressée par le développement d’applications (web & mobile)  
